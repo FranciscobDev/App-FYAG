@@ -72,6 +72,8 @@ fyag_cache_*.json
 .expo/
 **/.expo/
 .expo-shared/
+expo-env.d.ts
+**/expo-env.d.ts
 web-build/
 **/web-build/
 dist/
@@ -91,12 +93,14 @@ android/
 **/.kotlin/
 *.orig.*
 
-# 7. Binarios de aplicación compilados
+# 7. Binarios de aplicación compilados y empaquetados
 *.apk
 *.aab
 *.ipa
 *.app
 *.dSYM/
+*.tgz
+*.tar.gz
 
 # 8. Caches, linters y compilación TypeScript
 .cache/
@@ -118,10 +122,16 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# 10. Cobertura de pruebas (Testing)
+# 10. Cobertura de pruebas y auditoría (Testing / Snyk)
 coverage/
 **/coverage/
 .nyc_output/
+test-results/
+**/test-results/
+snyk-report*.json
+**/snyk-report*.json
+.husky/_/
+**/.husky/_/
 
 # 11. Archivos de respaldo locales y temporales
 frontend-web-backup/

@@ -46,16 +46,36 @@ backups/
 respaldos/
 uploads/
 
-# Logs, cobertura y temporales
+# Logs, cobertura, auditoría y temporales
 logs/
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 coverage/
 .nyc_output/
+test-results/
+snyk-report*.json
+.husky/_/
+*.tgz
+*.tar.gz
 *.bak
 *.backup
 *.tmp
 *.temp
 *~
+
+# Sistema Operativo, Editores y Asistentes IA
 .DS_Store
 Thumbs.db
+[Dd]esktop.ini
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+.agents/
+.claude/
+.gemini/
+.cursor/

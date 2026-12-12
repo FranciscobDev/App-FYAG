@@ -25,6 +25,7 @@ credentials.json
 # Expo & Bundler
 .expo/
 .expo-shared/
+expo-env.d.ts
 web-build/
 dist/
 dist-ssr/
@@ -51,12 +52,15 @@ out/
 *.crt
 *.pfx
 
-# Binarios compilados
+# Binarios compilados y empaquetados EAS
 *.apk
 *.aab
 *.ipa
 *.app
 *.dSYM/
+*.tgz
+*.tar.gz
+eas-build-*.tar.gz
 
 # Caché offline local y archivos temporales
 fyag_cache_*.json
@@ -70,19 +74,30 @@ fyag_cache_*.json
 *.temp
 *~
 
-# Logs y depuración
+# Logs, pruebas, auditoría y depuración
 logs/
 *.log
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 pnpm-debug.*
+coverage/
+.nyc_output/
+test-results/
+snyk-report*.json
+.husky/_/
 
-# Sistema Operativo y Editores
+# Sistema Operativo, Editores y Asistentes IA
 .DS_Store
 Thumbs.db
 [Dd]esktop.ini
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
+!.vscode/launch.json
 .idea/
+.agents/
+.claude/
+.gemini/
+.cursor/
+skills-lock.json
